@@ -1,0 +1,133 @@
+/* estilos generales */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* hero */
+.hero-seccion {
+  min-height: 85vh;
+  background: linear-gradient(to right, #1a5c38, #2e7d52);
+}
+
+/* botón verde personalizado */
+.btn-verde {
+  background-color: #1a5c38;
+  color: white;
+  border: none;
+}
+
+.btn-verde:hover {
+  background-color: #14482c;
+  color: white;
+}
+
+/* tarjeta de servicio */
+.tarjeta-servicio {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  height: 100%;
+  transition: transform 0.2s;
+}
+
+.tarjeta-servicio:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta-servicio .card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem;
+}
+
+.tarjeta-servicio .card-text {
+  flex: 1;
+  font-size: 0.88rem;
+  color: #555;
+}
+
+.tarjeta-servicio .icono-servicio {
+  font-size: 1.8rem;
+  color: #1a5c38;
+  margin-bottom: 0.75rem;
+}
+
+.tarjeta-servicio .card-title {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.tarjeta-servicio .btn-servicio {
+  margin-top: 1rem;
+  border: 2px solid #1a5c38;
+  color: #1a5c38;
+  background: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 0.4rem 1rem;
+}
+
+.tarjeta-servicio .btn-servicio:hover {
+  background: #1a5c38;
+  color: white;
+}
+
+/* carrusel de testimonios */
+.caja-testimonio {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 10px;
+  padding: 2rem;
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: center;
+  color: white;
+}
+
+.caja-testimonio p {
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.caja-testimonio .nombre {
+  font-weight: 700;
+  margin-top: 1rem;
+}
+
+.caja-testimonio .empresa {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* card de estadística */
+.card-estadistica {
+  background: #1a5c38;
+  color: white;
+  border-radius: 10px;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.card-estadistica .numero {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffc107;
+}
+
+.card-estadistica .etiqueta {
+  font-size: 0.82rem;
+  opacity: 0.85;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+  .hero-seccion {
+    min-height: 65vh;
+  }
+}
